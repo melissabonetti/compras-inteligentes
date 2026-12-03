@@ -33,6 +33,7 @@ window.SITE_CONFIG = {
 
   // Categorias: o "id" é o que você usa no campo "category" de cada produto
   categories: [
+    { id: "natal",       name: "Natal" },
     { id: "eletronicos", name: "Eletrônicos" },
     { id: "informatica", name: "Informática" },
     { id: "casa",        name: "Casa e decoração" },

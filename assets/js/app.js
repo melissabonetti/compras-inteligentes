@@ -15,6 +15,7 @@
     search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
     tag: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
     whats: '<path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 7.6 19.4z"/><path d="M9.2 8.6c-.4 2.9 3 6.6 6.2 6.2l.6-1.6-1.9-.9-.9.8a4 4 0 0 1-2.3-2.3l.8-.9-.9-1.9z"/>',
+    natal: '<path d="M12 2 6 10h3l-4 6h5v5h4v-5h5l-4-6h3z"/>',
     eletronicos: '<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/>',
     informatica: '<rect x="4" y="4" width="16" height="11" rx="2"/><path d="M2 20h20"/>',
     casa: '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/>',

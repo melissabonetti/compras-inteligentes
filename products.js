@@ -28,8 +28,8 @@
 
    O percentual de desconto é calculado automaticamente.
 
-   As 20 ofertas abaixo foram escolhidas no portal de afiliados da Shopee
-   (conta Compras Inteligentes) em 02/12/2026: desconto de 20% ou mais,
+   As ofertas abaixo foram escolhidas no portal de afiliados da Shopee
+   (conta Compras Inteligentes) em 02/12/2026 e 03/12/2026: desconto de 20% ou mais,
    nota 4,5 ou mais e muitas vendas. Os links foram gerados por essa conta. Preços mudam: confira de tempos em tempos.
 
    Para pegar novos produtos: affiliate.shopee.com.br > Oferta > Oferta de
@@ -42,6 +42,345 @@
   var img = function (code) { return "https://down-br.img.susercontent.com/file/" + code; };
 
   window.PRODUCTS = [
+    /* ---------------- NOVAS: NATAL ---------------- */
+    {
+      id: "papai-noel-escalador-musical",
+      name: "Papai Noel Escalador Musical que Sobe na Corda",
+      store: "shopee", category: "natal",
+      oldPrice: 229.99, price: 67.79,
+      image: img("br-11134207-820m8-mrgqfqm8stfpdf"),
+      gallery: [img("br-11134207-81z1k-mgr3sq19crnoa7"), img("br-11134207-81z1k-mgr3sq1c8pol24"), img("br-11134207-81z1k-mgr3sq1ptjb48a")],
+      link: "https://s.shopee.com.br/7fbrdFasKV",
+      description: "Enfeite de Natal elétrico: o Papai Noel sobe e desce pela corda tocando música. Faz sucesso com as crianças e na decoração da árvore.\nMais de 7 mil vendidos, nota 4,9. Loja lampadasstore.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: true, date: "2026-12-03", active: true
+    },
+    {
+      id: "cortina-led-fio-de-fada-300-leds",
+      name: "Cortina de LED Fio de Fada 300 LEDs 3x3 m com Controle",
+      store: "shopee", category: "natal",
+      oldPrice: 39.00, price: 25.15,
+      image: img("br-11134207-81z1k-me7jhbi32byad0"),
+      gallery: [img("br-11134207-81z1k-me7jhbi3553642"), img("br-11134207-81z1k-me7564hda41v8f"), img("br-11134207-81z1k-me7jhbi33qiqe8")],
+      link: "https://s.shopee.com.br/7Kz1Edc90P",
+      description: "Cortina de luzes de fio de fada com 300 LEDs, 3 x 3 metros, 8 modos de iluminação e controle remoto. Ideal para janelas, paredes e festas de fim de ano.\nMais de 40 mil vendidos, nota 4,8. Loja Yasmin Universal.",
+      priceNote: "Entre R$ 25,15 e R$ 33,75, conforme a cor.",
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: true, date: "2026-12-03", active: true
+    },
+    {
+      id: "projetor-led-natalino-16-temas",
+      name: "Projetor LED Natalino com 16 Temas",
+      store: "shopee", category: "natal",
+      oldPrice: 99.00, price: 39.88,
+      image: img("br-11134207-820lg-mtw3amr9o4xu08"),
+      gallery: [img("br-11134207-820lx-mtw3amr9cwea15"), img("br-11134207-820la-mtw3md5ficqp1a"), img("br-11134207-820l6-mtw3amr9h43m90")],
+      link: "https://s.shopee.com.br/7pvHpYaEzW",
+      description: "Projetor de luzes com 16 desenhos de Natal coloridos que giram na parede ou na fachada da casa. Decora sem precisar de escada nem fios pela casa toda.\nMais de 10 mil vendidos, nota 4,6. Loja PENGFA TECH.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: true, date: "2026-12-03", active: true
+    },
+    {
+      id: "pisca-pisca-natal-100-leds-10m",
+      name: "Pisca-Pisca de Natal 100 LEDs 10 m com 8 Funções",
+      store: "shopee", category: "natal",
+      oldPrice: 29.90, price: 11.99,
+      image: img("sg-11134201-7rdyh-m0yj94qxv1hjb2"),
+      gallery: [img("sg-11134201-7rdx8-m0yj95fcvawv43"), img("sg-11134201-7rdx4-m0yj97qbhwkw53"), img("sg-11134201-7rdvr-m0yj9a0664f8a0")],
+      link: "https://s.shopee.com.br/7VIRQwbVfQ",
+      description: "Cordão de pisca-pisca com 100 LEDs e 10 metros, 8 funções de iluminação e várias cores. Para a árvore, a varanda ou a vitrine.\nMais de 100 mil vendidos, nota 4,9. Loja ANJIN IMPORTS.",
+      priceNote: "Entre R$ 11,99 e R$ 16,99, conforme a cor e a voltagem.",
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: ELETRÔNICOS ---------------- */
+    {
+      id: "headphone-bluetooth-bateria-longa",
+      name: "Headphone Bluetooth Sem Fio com Bateria de Longa Duração",
+      store: "shopee", category: "eletronicos",
+      oldPrice: 80.00, price: 46.99,
+      image: img("br-11134207-820lw-mozd89yz0xdx96"),
+      gallery: [img("sg-11134201-81zuw-mn2ybqxr7qbn74"), img("sg-11134201-81zw3-mn2ybrc6l7nme1"), img("sg-11134201-81zv9-mn2ybrbdhdl4d1")],
+      link: "https://s.shopee.com.br/30q24fsdnc",
+      description: "Headphone Bluetooth 5.0 sem fio, dobrável e com bateria de longa duração. Bom para música, aulas e chamadas.\nMais de 70 mil vendidos, nota 4,8. Loja Escolha Simples.",
+      priceNote: "Entre R$ 46,99 e R$ 49,99, conforme a cor.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "fone-bluetooth-infantil-orelha-gatinho",
+      name: "Fone Bluetooth Infantil Orelha de Gatinho com LED",
+      store: "shopee", category: "eletronicos",
+      oldPrice: 26.10, price: 26.10,
+      image: img("sg-11134201-820nh-mnq01ce18zr689"),
+      gallery: [img("sg-11134201-820lw-mnq01chwmgatbb"), img("sg-11134201-820mq-mnq01cm6xxxi00"), img("sg-11134201-820lb-mnq01dfc2i2q41")],
+      link: "https://s.shopee.com.br/1gKeUFAVmX",
+      description: "Fone sem fio com orelhinhas de gato e luz de LED, em várias cores. Ótima ideia de presente para crianças.\nMais de 20 mil vendidos, nota 4,9. Loja TOP SHOP ELETRONICO.",
+      priceFrom: false,
+      priceNote: "Sem desconto no momento; pode sair um pouco mais barato com os cupons da loja.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: INFORMÁTICA ---------------- */
+    {
+      id: "carregador-turbo-20w-cabo-iphone",
+      name: "Carregador Turbo 20W USB-C + Cabo para iPhone",
+      store: "shopee", category: "informatica",
+      oldPrice: 50.00, price: 18.49,
+      image: img("sg-11134201-7rbkw-lpcg9rytbas79a"),
+      gallery: [img("sg-11134201-7rbnb-lpcg9tmgw06562"), img("sg-11134201-7rbnk-lpcg9uqp94w889"), img("sg-11134201-7rbmp-lpcg9wgar01f83")],
+      link: "https://s.shopee.com.br/1W1EHwB97W",
+      description: "Fonte de carregamento rápido de 20 W com saída USB-C e cabo compatível com iPhone.\nMais de 70 mil vendidos, nota 4,8. Loja ZSZ_SHOP.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "power-bank-10000mah",
+      name: "Carregador Portátil Power Bank 10.000 mAh",
+      store: "shopee", category: "informatica",
+      oldPrice: 37.49, price: 37.49,
+      image: img("br-11134207-820lh-mw070kyygao120"),
+      gallery: [img("br-11134207-7qukw-lgz1jaufe0ty23")],
+      link: "https://s.shopee.com.br/1Lho5dBmSV",
+      description: "Bateria externa universal para carregar o celular fora de casa, com versões de 10.000 e 5.000 mAh.\nMais de 80 mil vendidos, nota 4,6. Loja LUFEE ACESSÓRIOS.",
+      priceFrom: false,
+      priceNote: "R$ 36,49 pagando no Pix.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: CASA E DECORAÇÃO ---------------- */
+    {
+      id: "saco-organizador-cobertores-roupas",
+      name: "Saco Organizador para Cobertores e Roupas Anti-Poeira",
+      store: "shopee", category: "casa",
+      oldPrice: 30.00, price: 13.99,
+      image: img("br-11134207-820me-ms990bs5pmo485"),
+      gallery: [img("br-11134207-820ld-ms990bs5r18ke3"), img("br-11134207-820ln-ms990bs5v8xw15"), img("br-11134207-820lq-mqy49e5uqfpj4c")],
+      link: "https://s.shopee.com.br/9AQfQ1hxZ2",
+      description: "Caixa-saco dobrável com zíper e alças para guardar cobertores, edredons e roupas de frio, protegendo da poeira.\nMais de 300 mil vendidos, nota 4,9. Loja OnShopComercio.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "sapateira-desmontavel-4-ou-5-andares",
+      name: "Sapateira Desmontável de 4 ou 5 Andares",
+      store: "shopee", category: "casa",
+      oldPrice: 50.00, price: 19.98,
+      image: img("br-11134207-7r98o-m275pnv5hbnq94"),
+      gallery: [img("br-11134207-7r98o-ls74wbln90l792"), img("br-11134207-7r98o-m275pnv5aati0c"), img("br-11134207-7r98o-m275pnv5bpdy29")],
+      link: "https://s.shopee.com.br/907FDiiau1",
+      description: "Sapateira multiuso de montar, sem ferramentas, com 4 ou 5 andares. Organiza sapatos, brinquedos e objetos.\nMais de 200 mil vendidos, nota 4,6. Loja DonaLarana Casa.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "prateleira-canto-banheiro",
+      name: "Prateleira de Canto para Banheiro sem Furos",
+      store: "shopee", category: "casa",
+      oldPrice: 42.99, price: 11.45,
+      image: img("br-11134207-81z1k-mfvb2gx4p34791"),
+      gallery: [img("br-11134207-81z1k-mfvb2gx4qhondf"), img("br-11134207-81z1k-mfvb2gx4rw936b"), img("br-11134207-81z1k-mfvb2gx4tatjc2")],
+      link: "https://s.shopee.com.br/4B1zSrDvXH",
+      description: "Suporte de canto ou reto para shampoo e sabonete, em kits de 1 ou 2 peças, que se fixa na parede sem furar.\nMais de 100 mil vendidos, nota 4,7. Loja Papala Home Store.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: BELEZA ---------------- */
+    {
+      id: "hidratante-labial-carmed",
+      name: "Hidratante Labial Carmed",
+      store: "shopee", category: "beleza",
+      oldPrice: 23.90, price: 9.99,
+      image: img("br-11134207-7r98o-m0ejjwwjyv1c68"),
+      gallery: [img("br-11134207-820lp-mle2nmz5fwnab4"), img("br-11134207-81z1k-mfbckuaejkedf1"), img("br-11134207-81z1k-mfbckuaekyyt49")],
+      link: "https://s.shopee.com.br/50b6SOAkqS",
+      description: "Hidratante labial Carmed em várias versões e sabores, um dos queridinhos do momento. Bom para presentear.\nVendido pela loja oficial Droga Clara. Mais de 200 mil vendidos, nota 4,9.",
+      priceNote: "Entre R$ 9,99 e R$ 34,90, conforme a versão e a quantidade.",
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "protetor-solar-hidrabene-fps70",
+      name: "Protetor Solar Facial Clareador Hidrabene FPS 70",
+      store: "shopee", category: "beleza",
+      oldPrice: 59.90, price: 28.95,
+      image: img("br-11134207-820m1-mvp0dwbg6jgg0a"),
+      gallery: [img("br-11134207-820lk-mvoyqqp7n4zl6a"), img("br-11134207-820ly-mvp0dwbgar5s04"), img("br-11134207-820mf-mvoyqqp7rcox71")],
+      link: "https://s.shopee.com.br/5AuWehA7VV",
+      description: "Protetor solar facial FPS 70 com ação clareadora, para usar todos os dias.\nVendido pela loja oficial Hidrabene. Mais de 100 mil vendidos, nota 4,9.",
+      priceNote: "R$ 28,95 é a unidade. Os kits saem por até R$ 111,27.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "gel-facial-kokeshi-gota-colageno",
+      name: "Creme Gel Facial Gota de Colágeno Kokeshi 45 g",
+      store: "shopee", category: "beleza",
+      oldPrice: 63.90, price: 41.49,
+      image: img("br-11134207-820lp-mrvgs50iy8zr1f"),
+      gallery: [img("br-11134207-820lg-mrvgs50iwufb2a"), img("br-11134207-820lx-mrvgs50iznk791"), img("br-11134207-820le-mrvgs50ivfuv15")],
+      link: "https://s.shopee.com.br/4fyG3mC1WQ",
+      description: "Creme gel regenerador facial com colágeno, de textura leve, para hidratar a pele.\nVendido pela loja oficial Kokeshi. Mais de 80 mil vendidos, nota 4,9.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: COZINHA ---------------- */
+    {
+      id: "liquidificador-mondial-turbo-l99",
+      name: "Liquidificador Mondial Turbo L-99 550 W",
+      store: "shopee", category: "cozinha",
+      oldPrice: 107.35, price: 107.35,
+      image: img("br-11134207-7r98o-mc83lzgst4gw71"),
+      gallery: [img("br-11134207-7r98o-mc83lzgskp284e"), img("br-11134207-7r98o-mc83lzgsjahsc3"), img("br-11134207-7r98o-mc83lzgsrpwga7")],
+      link: "https://s.shopee.com.br/4qHgG5BOBT",
+      description: "Liquidificador Mondial de 550 W com 3 velocidades e função turbo.\nVendido pela loja oficial LOI BRASIL. Mais de 200 mil vendidos, nota 4,9.",
+      priceFrom: false,
+      priceNote: "Sem desconto no momento, mas é um dos liquidificadores mais vendidos da Shopee.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "cozedor-de-ovos-eletrico",
+      name: "Cozedor de Ovos Elétrico a Vapor",
+      store: "shopee", category: "cozinha",
+      oldPrice: 100.00, price: 28.21,
+      image: img("br-11134207-7r98o-mbxi2wd1amvtfc"),
+      gallery: [img("br-11134207-7r98o-mbuwye1t2h7r11"), img("br-11134207-7r98o-mbuwye1t6ox320"), img("br-11134207-7r98o-mbuwye1t83hj63")],
+      link: "https://s.shopee.com.br/1Lho5ep6zF",
+      description: "Cozinha vários ovos de uma vez no vapor, no ponto certo, sem panela nem fogão.\nMais de 100 mil vendidos, nota 4,9. Loja PENGFA TECH.",
+      priceNote: "Entre R$ 28,21 e R$ 36,99, conforme a cor e a voltagem.",
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "grill-sanduicheira-fama-750w",
+      name: "Grill e Sanduicheira Fama 750 W",
+      store: "shopee", category: "cozinha",
+      oldPrice: 99.90, price: 49.90,
+      image: img("sg-11134201-825bd-muw5iewyqdca83"),
+      gallery: [img("sg-11134201-8258b-muw5if34xxj7f9"), img("sg-11134201-8258t-muw5if6o53b5d0"), img("sg-11134201-821f2-mgwuwyfluzgp80")],
+      link: "https://s.shopee.com.br/1qe4gZnCyM",
+      description: "Grill e sanduicheira com revestimento cerâmico antiaderente e 750 W de potência.\nVendido pela loja oficial Britânia. Mais de 20 mil vendidos, nota 4,9.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: ESPORTES ---------------- */
+    {
+      id: "tenis-meia-feminino-calce-facil",
+      name: "Tênis Meia Feminino Calce Fácil",
+      store: "shopee", category: "esportes",
+      oldPrice: 59.90, price: 29.90,
+      image: img("br-11134207-820ma-mnx8czipq39ea6"),
+      gallery: [img("br-11134207-7r98o-lzjvttlp3x5h7e"), img("br-11134207-7r98o-lzjvttlpjdc121"), img("br-11134207-7r98o-lklsn21npbj067")],
+      link: "https://s.shopee.com.br/1gKeUGnqJL",
+      description: "Tênis estilo meia, leve e confortável, que se calça sem cadarço. Para caminhada, academia e o dia a dia.\nMais de 400 mil vendidos, nota 4,7. Loja ESSER CALÇADOS.",
+      priceNote: "Entre R$ 29,90 e R$ 32,90, conforme a cor e o tamanho.",
+      coupon: "", couponInfo: "",
+      dayDeal: true, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "aparelho-abdominal-portatil-ventosas",
+      name: "Aparelho de Abdominal Portátil com Ventosas",
+      store: "shopee", category: "esportes",
+      oldPrice: 109.00, price: 35.99,
+      image: img("br-11134207-81z1k-mg93czpmz30ld9"),
+      gallery: [img("br-11134207-7r98o-lyny5idv9kpx49"), img("br-11134207-7r98o-lyny5idvazadd2"), img("br-11134207-7r98o-lyny5idvcdutd5")],
+      link: "https://s.shopee.com.br/qlXUjr10C",
+      description: "Suporte de abdominal que gruda no chão com ventosas fortes, com 3 ajustes. Para treinar em casa.\nMais de 40 mil vendidos, nota 4,9. Loja DG Store1.",
+      priceNote: "Entre R$ 35,99 e R$ 36,99.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: MODA ---------------- */
+    {
+      id: "vestido-midi-algodao-com-bolsos",
+      name: "Vestido Midi 100% Algodão com Bolsos",
+      store: "shopee", category: "moda",
+      oldPrice: 129.99, price: 37.99,
+      image: img("br-11134207-7r98o-mabc3ibg01vd7b"),
+      gallery: [img("br-11134207-7r98o-mabc3ibg1gftfc"), img("br-11134207-7r98o-mabc3ibg2v09e5"), img("br-11134207-820lj-mvf00cg9y7ltf4")],
+      link: "https://s.shopee.com.br/gS7IQreLB",
+      description: "Vestido midi de algodão, confortável e com bolsos, para usar no dia a dia.\nMais de 6 mil vendidos, nota 4,8. Loja Donna Ve.",
+      priceNote: "Entre R$ 37,99 e R$ 39,99, conforme a cor e o tamanho.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "vestido-midi-duna-manga-bufante",
+      name: "Vestido Midi Duna com Manga Bufante e Laço",
+      store: "shopee", category: "moda",
+      oldPrice: 190.00, price: 68.99,
+      image: img("br-11134207-820lq-mvun78v1a802d3"),
+      gallery: [img("br-11134207-820lx-msh7c2tq45qcd3"), img("br-11134207-820lo-mvun78v18tfmb5"), img("br-11134207-820ma-mvun78v10e0yce")],
+      link: "https://s.shopee.com.br/2LaLHVgMb1",
+      description: "Vestido midi acinturado com manga bufante e laço, bom para as festas de fim de ano.\nMais de 9 mil vendidos, nota 4,9. Loja AVIE MODA.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: INFANTIL ---------------- */
+    {
+      id: "kit-8-mordedores-bebe",
+      name: "Kit 8 Mordedores Sensoriais para Bebê com Chocalho",
+      store: "shopee", category: "infantil",
+      oldPrice: 39.99, price: 23.50,
+      image: img("br-11134207-820ma-mrhk6vuqjnk580"),
+      gallery: [img("sg-11134201-7rdxk-mdm3xq3tnu1gcc"), img("sg-11134201-7rdwz-mdm3xshk50qk73"), img("sg-11134201-7rdyv-mdm3xv6o6us5b1")],
+      link: "https://s.shopee.com.br/2qWbsQeSa8",
+      description: "Kit com 8 mordedores macios e chocalhos para estimular os sentidos do bebê e aliviar o desconforto dos dentinhos.\nMais de 70 mil vendidos, nota 4,9. Loja LALA TOYS.",
+      priceFrom: false,
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "bicicleta-infantil-aro-12-nathor",
+      name: "Bicicleta Infantil Aro 12 Nathor com Rodinhas",
+      store: "shopee", category: "infantil",
+      oldPrice: 189.91, price: 189.91,
+      image: img("br-11134201-820lg-mqyemhwtko3o9e"),
+      gallery: [img("br-11134207-7r98o-lzf3edblvjx1d5"), img("br-11134201-820lr-mr5waf170r2d48"), img("br-11134207-7r98o-ly6z360841at4a")],
+      link: "https://s.shopee.com.br/2gDBg7f5v7",
+      description: "Bicicleta infantil aro 12 da Nathor com rodinhas, cestinha e freio a tambor. Presente clássico de Natal.\nVendida pela loja oficial Zociella Kids. Mais de 40 mil vendidos, nota 4,9.",
+      priceFrom: false,
+      priceNote: "Sem desconto no momento.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    /* ---------------- NOVAS: OUTROS ---------------- */
+    {
+      id: "coleira-peitoral-com-guia-caes",
+      name: "Coleira Peitoral com Guia para Cães Pequenos e Médios",
+      store: "shopee", category: "outros",
+      oldPrice: 24.90, price: 13.89,
+      image: img("br-11134207-7r98o-m16zhf1ljn7yae"),
+      gallery: [img("br-11134207-7r98o-m16zhf1lgu32d3"), img("br-11134207-7r98o-m16zhf1ll1seab"), img("br-11134207-7r98o-m16zhf1lnuxa06")],
+      link: "https://s.shopee.com.br/3B9SH2dBuE",
+      description: "Peitoral acolchoado com guia para passear com cães pequenos e médios, em várias cores e tamanhos.\nMais de 100 mil vendidos, nota 4,9. Loja lucky chegou.",
+      priceNote: "Entre R$ 13,89 e R$ 20,99, conforme o tamanho.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
+    {
+      id: "racao-umida-friskies-caixa-15",
+      name: "Ração Úmida Friskies 85 g – Caixa com 15",
+      store: "shopee", category: "outros",
+      oldPrice: 79.90, price: 32.90,
+      image: img("br-11134207-820l6-mqce0aqfsikhfd"),
+      gallery: [img("br-11134207-820m7-ms2v0d0gqvwme9"), img("br-11134207-820lt-ms2v0d0go2rqb2"), img("br-11134207-820lp-ms2v0d0gmo7a87")],
+      link: "https://s.shopee.com.br/30q24jdpFD",
+      description: "Caixa com 15 sachês de ração úmida Friskies para gatos.\nVendida pela loja oficial LeluPets. Mais de 90 mil vendidos, nota 5,0.",
+      priceNote: "Entre R$ 32,90 e R$ 39,90, conforme o sabor.",
+      coupon: "", couponInfo: "",
+      dayDeal: false, featured: false, date: "2026-12-03", active: true
+    },
     /* ---------------- ELETRÔNICOS ---------------- */
     {
       id: "fone-sem-fio-pro5-cancelamento-ruido",
@@ -54,7 +393,7 @@
       description: "Fone Bluetooth sem fio com cancelamento de ruído e pareamento pop-up, compatível com iPhone e Android.\nMais de 100 mil vendidos, nota 4,7. Loja HerberT Eletrônico.",
       priceNote: "Entre R$ 42,98 e R$ 48,98, conforme o modelo escolhido.",
       coupon: "", couponInfo: "",
-      dayDeal: true, featured: true, date: "2026-12-02", active: true
+      dayDeal: true, featured: false, date: "2026-12-02", active: true
     },
     {
       id: "fone-sem-fio-cancelamento-ruido-popup",
@@ -121,7 +460,7 @@
       description: "Luminária de mesa sem fio em aço, com controle por toque, luz LED quente ajustável e recarga por USB.\nMais de 60 mil vendidos, nota 4,8. Loja Nova Link.",
       priceFrom: false,
       coupon: "", couponInfo: "",
-      dayDeal: false, featured: true, date: "2026-12-02", active: true
+      dayDeal: false, featured: false, date: "2026-12-02", active: true
     },
     {
       id: "jogo-de-lencol-400-fios",
@@ -190,7 +529,7 @@
       priceFrom: false,
       priceNote: "R$ 94,99 pagando no Pix.",
       coupon: "", couponInfo: "",
-      dayDeal: true, featured: true, date: "2026-12-02", active: true
+      dayDeal: true, featured: false, date: "2026-12-02", active: true
     },
     /* ---------------- COZINHA ---------------- */
     {

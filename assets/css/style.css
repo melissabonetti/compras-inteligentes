@@ -86,7 +86,7 @@ svg.i { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none;
 .header { border-bottom: 1px solid var(--line); }
 .nav .wrap { display: flex; align-items: center; gap: 2px; overflow-x: auto; scrollbar-width: none; padding-top: 6px; padding-bottom: 6px; }
 .nav .wrap::-webkit-scrollbar { display: none; }
-.nav a { padding: 7px 9px; border-radius: 8px; font-size: 14px; font-weight: 500; color: #222; white-space: nowrap; transition: background .2s, color .2s; }
+.nav a { padding: 7px 7px; border-radius: 8px; font-size: 14px; font-weight: 500; color: #222; white-space: nowrap; transition: background .2s, color .2s; }
 .nav a:hover { color: var(--brand); }
 .nav a.active { color: var(--brand); font-weight: 700; }
 .nav .nav-hot { margin-left: auto; background: var(--brand); color: #fff; font-weight: 700; display: inline-flex; align-items: center; gap: 5px; }
@@ -147,7 +147,7 @@ svg.i { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none;
 .tag-fire { font-size: 12px; font-weight: 800; background: var(--brand); color: #fff; padding: 3px 8px; border-radius: 6px; letter-spacing: .02em; }
 
 /* Categorias */
-.cats { display: grid; grid-template-columns: repeat(9, 1fr); gap: 10px; }
+.cats { display: grid; grid-template-columns: repeat(10, 1fr); gap: 10px; }
 .cat {
   background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 8px; text-align: center;
   font-size: 13px; font-weight: 600; display: flex; flex-direction: column; align-items: center; gap: 8px;
