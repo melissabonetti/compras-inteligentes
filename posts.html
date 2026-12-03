@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Posts do grupo — Compras Inteligentes</title>
+<style>
+:root{--brand:#EE4D2D;--ink:#111;--muted:#6b6b6b;--line:#ebebeb;--soft:#f5f5f5;--green:#1FAF5A}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;font-size:15px}
+header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+h1{font-size:20px;margin:14px 0 2px}.sub{color:var(--muted);font-size:13px;margin:0 0 10px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;white-space:nowrap;cursor:pointer}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.prog{font-size:13px;color:var(--muted);margin:14px 0 6px}
+.card{border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+.card.done{opacity:.55}
+.top{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--soft)}
+.hora{font-weight:800;font-size:15px}.nome{font-size:13px;color:var(--muted);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chk{display:flex;align-items:center;gap:5px;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+pre{margin:0;padding:12px;white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;line-height:1.45}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 12px 12px}.acts .full{grid-column:1/-1}
+.ph{display:block;width:100%;max-height:320px;object-fit:contain;background:#fff;border-bottom:1px solid var(--line)}
+.ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink)}
+.btn{border:0;border-radius:10px;padding:11px;font-weight:700;font-size:14px;cursor:pointer;text-align:center;text-decoration:none}
+.copy{background:var(--ink);color:#fff}.wa{background:var(--green);color:#fff}
+.tip{background:#FFF1ED;border:1px solid #F5C9BD;border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.45;margin:12px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+</style></head><body>
+<header><div class="wrap"><h1>Posts do grupo · Compras Inteligentes</h1><p class="sub">No celular, toque em <b>Enviar com foto</b> e escolha o grupo: a foto vai com o texto na legenda. No computador, use <b>Copiar foto</b> e cole no WhatsApp Web, depois <b>Copiar texto</b>.</p><div class="tabs" id="tabs"></div></div></header>
+<main class="wrap" id="main"></main>
+<div class="toast" id="toast"></div>
+<script src="assets/js/posts.js"></script></body></html>
