@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compras Inteligentes | Ofertas, promoções e achadinhos com desconto de verdade</title>
+  <meta name="description" content="As melhores ofertas e achadinhos da Amazon, Shopee, Mercado Livre, AliExpress e outras lojas, revisados todos os dias.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Compras Inteligentes | Ofertas e achadinhos">
+  <meta property="og:description" content="As melhores ofertas das maiores lojas do Brasil, num só lugar.">
+  <meta name="theme-color" content="#16132B">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main class="wrap">
+    <!-- Banner de destaque -->
+    <section class="hero">
+      <div class="hero-box">
+        <div>
+          <span class="eyebrow">Ofertas da semana</span>
+          <h1>Achadinhos da Shopee com desconto de verdade</h1>
+          <p>Todo dia a gente seleciona as melhores promoções da Shopee, confere o preço e traz aqui. Você compra direto no site oficial da loja.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-dark btn-lg" href="ofertas.html?dia=1">Ver ofertas do dia</a>
+            <a class="btn btn-outline-green btn-lg js-vip-link" href="#" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 7.6 19.4z"/><path d="M9.2 8.6c-.4 2.9 3 6.6 6.2 6.2l.6-1.6-1.9-.9-.9.8a4 4 0 0 1-2.3-2.3l.8-.9-.9-1.9z"/></svg> Entrar no grupo VIP</a>
+          </div>
+          <div class="hero-stat"><b id="hero-count">0</b> ofertas no ar agora · descontos de até <b id="hero-max">0%</b></div>
+        </div>
+        <div class="hero-visual" id="hero-visual" aria-label="Produtos em destaque"></div>
+      </div>
+
+      <div class="trust">
+        <div><span class="ti"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><b>Atualizado todo dia</b>Ofertas revisadas</span></div>
+        <div><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>Lojas oficiais</b>Compra segura na loja</span></div>
+        <div><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M19 5 5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></span><span><b>Desconto real</b>Preço antigo x atual</span></div>
+        <div><span class="ti"><svg class="i" viewBox="0 0 24 24"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 7.6 19.4z"/></svg></span><span><b>Grupo VIP</b>Ofertas antes de acabar</span></div>
+      </div>
+    </section>
+
+    <!-- Categorias -->
+    <section class="section">
+      <div class="section-head"><div><h2>Categorias</h2><p>Encontre rápido o que você procura</p></div><a class="see-all" href="ofertas.html">Todas as ofertas →</a></div>
+      <div class="cats" id="cats"></div>
+    </section>
+
+    <!-- Ofertas do dia -->
+    <section class="section" id="sec-day">
+      <div class="section-head"><div><h2>Ofertas do dia <span class="tag-fire">HOJE</span></h2><p>Selecionadas a dedo, por tempo limitado</p></div><a class="see-all" href="ofertas.html?dia=1">Ver todas →</a></div>
+      <div class="row-scroll" id="day-list"></div>
+    </section>
+
+    <!-- Grupo VIP -->
+    <div class="vip">
+      <span class="vi"><svg class="i" viewBox="0 0 24 24"><path d="M3 21l1.7-4.6A8.5 8.5 0 1 1 7.6 19.4z"/><path d="M9.2 8.6c-.4 2.9 3 6.6 6.2 6.2l.6-1.6-1.9-.9-.9.8a4 4 0 0 1-2.3-2.3l.8-.9-.9-1.9z"/></svg></span>
+      <div><h3>Grupo VIP de promoções no WhatsApp</h3><p>As melhores ofertas chegam primeiro no grupo. É de graça.</p></div>
+      <a class="btn js-vip-link" href="#" target="_blank" rel="noopener">Entrar no grupo</a>
+    </div>
+
+    <!-- Maiores descontos -->
+    <section class="section">
+      <div class="section-head"><div><h2>Maiores descontos</h2><p>Os produtos com a maior queda de preço</p></div><a class="see-all" href="ofertas.html?sort=desconto">Ver todos →</a></div>
+      <div class="grid" id="top-list"></div>
+    </section>
+
+    <!-- Lista de promoções -->
+    <section class="section">
+      <div class="section-head"><div><h2>Últimas promoções</h2><p>Acabaram de entrar no site</p></div><a class="see-all" href="ofertas.html">Ver todas →</a></div>
+      <div class="grid" id="latest-list"></div>
+      <div class="load-more" id="load-more"><button type="button" class="btn btn-ghost btn-lg">Carregar mais ofertas</button></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="config.js"></script>
+  <script src="products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

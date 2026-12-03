@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todas as ofertas | Compras Inteligentes</title>
+  <meta name="description" content="Pesquise e filtre ofertas por categoria e loja. Promoções da Amazon, Shopee, Mercado Livre, AliExpress e mais.">
+  <meta name="theme-color" content="#16132B">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="offers">
+  <div id="site-header"></div>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1 id="page-title">Todas as ofertas</h1>
+      <p>Pesquise, filtre por categoria ou loja e ordene como preferir.</p>
+    </div>
+
+    <div class="filters">
+      <div class="filters-row">
+        <div class="field">
+          <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="sr-only" for="f-q">Pesquisar</label>
+          <input id="f-q" type="search" placeholder="Pesquisar nesta lista..." autocomplete="off">
+        </div>
+        <label class="sr-only" for="f-loja">Loja</label>
+        <select id="f-loja"></select>
+        <label class="sr-only" for="f-sort">Ordenar</label>
+        <select id="f-sort">
+          <option value="recentes">Mais recentes</option>
+          <option value="desconto">Maiores descontos</option>
+          <option value="menor-preco">Menor preço</option>
+          <option value="maior-preco">Maior preço</option>
+        </select>
+        <label class="chip" style="display:inline-flex;gap:8px;align-items:center;cursor:pointer">
+          <input type="checkbox" id="f-dia" style="accent-color:var(--brand);width:16px;height:16px;margin:0"> Só ofertas do dia
+        </label>
+      </div>
+      <div class="chips" id="f-cats" role="group" aria-label="Categorias"></div>
+    </div>
+
+    <div class="result-bar">
+      <span id="result-count"></span>
+      <button type="button" class="link-btn" id="clear">Limpar filtros</button>
+    </div>
+
+    <div class="grid" id="offers-list"></div>
+    <div id="offers-empty"></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="config.js"></script>
+  <script src="products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
