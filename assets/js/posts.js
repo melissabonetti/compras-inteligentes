@@ -10,13 +10,16 @@ function msg(p){var pf=p.priceFrom!==false,off=p.oldPrice>p.price,L=[short(p.nam
  if(off)L.push('de '+brl(p.oldPrice),(pf?'a partir de':'por')+' '+brl(p.price)+' 🔥','💸 Você economiza '+brl(p.oldPrice-p.price));else L.push((pf?'a partir de':'por')+' '+brl(p.price)+' 🔥');
  if(p.priceNote)L.push('ℹ️ '+p.priceNote);var sh=shop(p.description||'');L.push('','✅ Vendido na Shopee'+(sh?' pela '+sh:''));var st=stats(p.description||'');if(st)L.push('⭐ '+st);
  L.push('','🛒 Compre aqui 👉 '+SITE+'/produto.html?id='+p.id,'🔗 Link direto da loja: '+p.link,'','📲 Grupo com vagas: '+GRUPO);return L.join('\n')}
-var act=(window.PRODUCTS||[]).filter(function(p){return p.active!==false}),by={},cats=[];
-act.slice().sort(function(a,b){return (b.oldPrice-b.price)/b.oldPrice-(a.oldPrice-a.price)/a.oldPrice}).forEach(function(p){if(!by[p.category]){by[p.category]=[];cats.push(p.category)}by[p.category].push(p)});
-cats.sort(function(a,b){return by[b].length-by[a].length});var ord=[],left=true;while(left){left=false;cats.forEach(function(c){if(by[c].length){ord.push(by[c].shift());left=true}})}
+var act=(window.PRODUCTS||[]).filter(function(p){return p.active!==false}),ord=[];
+/* produtos mais novos primeiro: cada leva (data) entra inteira antes da anterior, misturando categorias */
+var datas=[];act.forEach(function(p){var d=p.date||'';if(datas.indexOf(d)<0)datas.push(d)});datas.sort().reverse();
+datas.forEach(function(dt){var by={},cats=[];
+ act.filter(function(p){return (p.date||'')===dt}).sort(function(a,b){return (b.oldPrice-b.price)/b.oldPrice-(a.oldPrice-a.price)/a.oldPrice}).forEach(function(p){if(!by[p.category]){by[p.category]=[];cats.push(p.category)}by[p.category].push(p)});
+ cats.sort(function(a,b){return by[b].length-by[a].length});var left=true;while(left){left=false;cats.forEach(function(c){if(by[c].length){ord.push(by[c].shift());left=true}})}});
 var dias=[];ord.forEach(function(p,i){var d=Math.floor(i/POR_DIA),k=i%POR_DIA,mi=INI*60+k*30;(dias[d]=dias[d]||[]).push({hora:('0'+Math.floor(mi/60)).slice(-2)+':'+(mi%60?'30':'00'),nome:p.name,cat:p.category,texto:msg(p),img:p.image})});
 return {dias:dias,fixos:FIXOS};
 })();
-var KEY='ci-posts-v2',done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+var KEY='ci-posts-v3',done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}}
 var tabs=DATA.dias.map(function(_,i){return{id:'d'+i,label:'Dia '+(i+1)}}).concat([{id:'fixos',label:'Fixos do grupo'}]);
 var cur='d0';
